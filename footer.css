@@ -1,0 +1,125 @@
+.site-footer {
+  position: relative;
+  background-color: #003747;      /* dark teal */
+  color: #ffffff;
+  padding: 24px 40px 22px;
+  overflow: hidden;
+  font-size: 12px;
+  margin-bottom: -200px;
+}
+
+.footer-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;                     /* keep content above image */
+}
+
+/* Support text */
+.footer-support {
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  max-width: 900px;
+  margin-bottom: 12px;
+  line-height: 1.4;
+  margin-left: -100px;              /* small shift left; tweak value */  
+}
+
+/* Top three boxes */
+.footer-top-row {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 26px;
+  margin-left:-100px;
+}
+
+.footer-box {
+  border: 1px dashed rgba(255, 255, 255, 0.6);
+  padding: 10px 16px 12px;
+  min-width: 170px;
+}
+
+.footer-box h3 {
+  font-size: 11px;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.footer-box ul {
+  list-style: none;
+}
+
+.footer-box li {
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+/* Brand + bottom links */
+.footer-brand-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-top: 12px;
+}
+
+.footer-brand {
+  color: #ffffff;
+  margin-left: -80px;              /* small shift left; tweak value */
+  margin-bottom: 16px;  
+}
+.footer-brand img {
+  height: 300px;
+  margin-bottom: -30px;
+  margin-top: -50px;
+  margin-left: 20px;
+}
+.footer-logo-name {
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.footer-logo-sub {
+  font-size: 14px;
+}
+
+/* Bottom links */
+.footer-links {
+  display: flex;
+  gap: 14px;
+  font-size: 11px;
+  align-items: center;
+}
+
+.footer-links a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+/* Right-side squiggly graphic */
+.footer-graphic {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  top: 0;
+  width: 45%;                      /* adjust to fit image */
+  pointer-events: none;
+}
+
+.footer-graphic img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.9;
+}
+.main-wrapper {
+  padding-bottom: 0;
+}
+* {
+  margin-bottom: 0;
+}

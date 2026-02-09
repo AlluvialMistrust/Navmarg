@@ -1,0 +1,56 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body {
+  background: #ffffff;
+}
+
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5px 60px;
+}
+
+.logo-wrap img {
+  height: 80px;
+}
+
+.main-nav a {
+  margin: 0 15px;
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  text-decoration: none;
+  color: #333;
+  font-size: 20px;
+}
+
+.main-nav a:hover {
+  color: #0088BC;
+  font-weight: 600;
+  border-bottom: 3px dotted #0088BC;
+}
+
+.menu-btn {
+  width: 70px;
+  height: 50px;
+  border-radius: 20px;
+  border: none;
+  background: #1a0b09;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 7px;
+  cursor: pointer;
+}
+
+.menu-btn span {
+  width: 28px;
+  height: 3px;
+  background: #ffffff;
+  border-radius: 2px;
+}

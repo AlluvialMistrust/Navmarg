@@ -1,0 +1,144 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body {
+  background: #ffffff;
+}
+h1{
+  font-family: "Inknut Antiqua", serif;
+  font-size: x-large;
+}
+/* HEADER */
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5px 60px;
+}
+
+.logo-wrap img {
+  height: 80px;
+}
+
+.main-nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #333;
+  font-size: 20px;
+}
+.main-nav a:hover {
+  color: #0088BC;
+  font-weight: 600;
+  border-bottom: 3px dotted #0088BC;
+}
+.menu-btn {
+  width: 70px;
+  height: 50px;
+  border-radius: 20px;
+  border: none;
+  background: #1a0b09;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 7px;
+  cursor: pointer;
+}
+
+.menu-btn span {
+  width: 28px;
+  height: 3px;
+  background: #ffffff;
+  border-radius: 2px;
+}
+
+/* Page layout */
+.page {
+  padding: 16px 24px 40px;
+}
+
+/* Title */
+.title-bar {
+  text-align: center;
+  margin-top: 24px;
+  margin-bottom: 22px;
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 48px;
+  font-weight: 400px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+
+/* Product card container */
+.product-card {
+  background-color: #e6e6e6;
+  border-radius: 3px;
+  padding: 28px 28px 32px;
+  margin-top: 10px;
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  gap: 32px;
+}
+
+/* Left white area */
+.product-image-area {
+  background-color: #ffffff;
+  border-radius: 3px;
+  max-width: 600px;
+  min-height: 230px;
+  position: relative;
+}
+
+/* Right info side */
+.product-info {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Big MARU XL title */
+.product-name {
+  font-family: "Instrument Sans", serif;
+  font-size: 135px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  margin-bottom: 20px;
+}
+
+/* Description text */
+.product-text {
+  font-family: "Instrument Sans", sans-serif;
+  font-weight: 400;
+  font-size: 21px;
+  line-height: 100%;
+  margin-bottom: 32px;
+}
+
+/* Buy Now button with shadow */
+.buy-btn {
+  align-self: flex-start;
+  margin-top: auto;
+  padding: 10px 28px;
+  border-radius: 20px;
+  border: none;
+  background: #111;
+  color: #fff;
+  font-size: 12px;
+  cursor: pointer;
+  box-shadow: 0 10px 12px rgba(0, 0, 0, 0.35);
+}
+
+/* Responsive tweaks */
+@media (max-width: 800px) {
+  .product-card {
+    grid-template-columns: 1fr;
+  }
+
+  .product-name {
+    font-size: 48px;
+  }
+}

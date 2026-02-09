@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>NAVMARG | Contact</title>
+  <link rel="icon" type="image/png" href="images/Icons/navmargrem.png" />
+  <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Inknut+Antiqua:wght@400;600&display=swap">
+  <link rel="stylesheet" href="assets/css/contact.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo-wrap">
+      <a href="#"><img src="images/Icons/navmargrem.png" alt="Navmarg logo" /></a>
+    </div>
+
+       <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="research.html">Research</a>
+      <a href="products.html">Products</a>
+      <a href="team.html">Team</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <button class="menu-btn" aria-label="Open menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <main class="page">
+    <h1 class="contact-title">Contact Us</h1>
+
+    <section class="contact-layout">
+      <!-- Left light-blue card -->
+      <div class="contact-card">
+        <div class="contact-card-inner">
+          <!-- Put map / illustration here later -->
+        </div>
+      </div>
+
+      <!-- Right form panel -->
+      <form class="contact-form">
+        <div class="row two-cols">
+          <div class="field">
+            <label>First Name</label>
+            <input type="text" />
+          </div>
+          <div class="field">
+            <label>Last Name</label>
+            <input type="text" />
+          </div>
+        </div>
+
+        <div class="row two-cols">
+          <div class="field">
+            <label>Email</label>
+            <input type="email" />
+          </div>
+          <div class="field">
+            <label>Phone Number</label>
+            <input type="tel" placeholder="+91" />
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="field">
+            <label>Select Subject?</label>
+            <div class="radio-row">
+              <label><input type="radio" name="subject" checked> General Inquiry</label>
+              <label><input type="radio" name="subject"> General Inquiry</label>
+              <label><input type="radio" name="subject"> General Inquiry</label>
+              <label><input type="radio" name="subject"> General Inquiry</label>
+            </div>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="field">
+            <label>Message</label>
+            <textarea rows="3" placeholder="Write your message.."></textarea>
+          </div>
+        </div>
+
+        <div class="row btn-row">
+          <button type="submit" class="send-btn">Send Message</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <script src="contact.js"></script>
+</body>
+</html>
